@@ -32,8 +32,9 @@
       font-family: "Noto Sans JP", sans-serif; /* フォントを Noto Sans JP に */
 
       display: flex;             /* 中身を中央に置くために flex を使う */
-      justify-content: center;   /* 横方向の中央 */
-      align-items: center;       /* 縦方向の中央 */
+      flex-direction: column;    /* カードとフッターを縦に並べる */
+      justify-content: center;   /* 縦方向の中央 */
+      align-items: center;       /* 横方向の中央 */
       padding: 40px 16px;        /* 画面の端とカードの間のすき間 */
       box-sizing: border-box;    /* padding を含めて高さを計算する */
     }
@@ -190,6 +191,13 @@
       height: auto;         /* 高さは縦横比を保って自動で決める */
       border-radius: 12px;  /* 画像の角も少し丸くする */
     }
+
+    footer {
+      /* footer = ページの一番下に置くフッター */
+      color: rgba(255, 255, 255, 0.8); /* 赤い背景の上でも読める、少し透けた白 */
+      font-size: 14px;
+      margin-top: 24px;          /* カードとのすき間 */
+    }
   </style>
 </head>
 
@@ -236,6 +244,12 @@
     <a href="https://www.google.com">Googleを開く</a>
     <img src="lesson5.png" alt="自分の写真">
   </div>
+
+  <footer>
+    <!-- ↑ footer = ページの一番下に置く情報（著作権表示など） -->
+    <small>&copy; 2025 天田彩音</small>
+    <!-- ↑ &copy; は「©」マークを表示するための書き方 -->
+  </footer>
 
 </body>
 <!-- ↑ HTMLの終わり -->
